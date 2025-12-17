@@ -5,11 +5,11 @@
 git clone https://github.com/your-username/superwhisper-clone.git
 cd superwhisper-clone
 
-2️⃣ Install Dependencies
+## 2️⃣ Install Dependencies
 
 npm install
 
-3️⃣ Start Development Server
+## 3️⃣ Start Development Server
 
 npm run dev
 
