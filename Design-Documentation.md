@@ -1,7 +1,3 @@
----
-
-## **5️⃣ Design-Documentation.md**
-```markdown
 # Design Documentation
 
 **Pixel-perfect Design → Code Mapping**
